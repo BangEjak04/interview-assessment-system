@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/lend6357/interview-assessment-system/
+    - /bin/cp -r * $DEPLOYPATH
